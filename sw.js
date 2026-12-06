@@ -1,4 +1,4 @@
-/* 台中的民數記 service worker：離線也能開啟 App 外殼。
+/* 主恢復的民數記 service worker：離線也能開啟 App 外殼。
  * 只快取本站（同源）的靜態檔；Google API、Apps Script、OAuth 等跨網域請求一律不攔截、不快取。
  * 快取版本號與預快取清單由 scripts/build-web.mjs 在建置時填入。 */
 const CACHE = 'forms-app-8a759fa303ea';
